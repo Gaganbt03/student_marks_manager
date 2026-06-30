@@ -1,0 +1,9 @@
+model\Student.class
+util\SqlErrorMessages.class
+model\ResultOperations.class
+database\DatabaseConnection.class
+service\StudentService.class
+ui\ResultManagementUI$1.class
+database\DatabaseConfig.class
+ui\ResultManagementUI.class
+util\ValidationUtil.class
